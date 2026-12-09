@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "algorithm": "SHA256withECDSA",
   "signatures": {
-    "catalog.json": "MEUCIGduYENH2W2CkKSS/qgSMeueO+Cdu+erzgU7NDzkPNLOAiEA53YXXMz3J950cRxewjCTYJe0MuSo4aZnYniomtiLpGQ=",
-    "policies.json": "MEYCIQDooqQaj++jy7J7EoDf4GnkFKwk99nfArtgCecjQpTQqQIhAIe8MeP/PZzCZh5DD0WXbfDdY9szuzurPTDLfjryC2LJ"
+    "catalog.json": "MEUCIQCdf1m8Pe8rwZgPmcPljtnh2aQYw5ZcwdalmP2uApEXdQIgWB5Yj9b1RjowtxFPpSqMKed4EZ4sQhIZsN03WY0LL10=",
+    "policies.json": "MEUCIQDvofW/8hDAf1gnzp5dsduCC1WtW5uVlRyukVp8JwxwYgIgDSkNFxWt3HgnLu+a7/bTAEJaGv+VxmUkZ8zxOPrRx0c="
   },
   "sha256": {
-    "catalog.json": "67fae21c2957fa56471ab6e3dc4f4662725cf48ce88c17182c15fb22f5a739f5",
-    "policies.json": "caadf6c7f47ff4befb81999714bc0b8e1b1518581df65b5335a7f2237d1fe3a6"
+    "catalog.json": "604e5f75f26981204e3c77eb7065155695f2e149e05d8248e0196968d88fa29f",
+    "policies.json": "9cef44e7cea91b9d26ac747b57128e225fa77f76a786ec3adb84e01bef3e57aa"
   }
 }

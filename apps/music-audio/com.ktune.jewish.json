@@ -1,0 +1,22 @@
+{
+  "packageName": "com.ktune.jewish",
+  "displayName": {
+    "he": "K-tune",
+    "en": "K-tune"
+  },
+  "category": "MUSIC_AUDIO",
+  "minimumVersionCode": 157,
+  "sha256": "63ee2de98a39f324c5b319c4f62020b812bf1d2304fa5532de03c63c67339725",
+  "availableInStore": true,
+  "grantsNetworkAccess": true,
+  "minUserMode": "MOST_OPEN",
+  "flags": {
+    "hasUnmodestImage": true
+  },
+  "source": {
+    "type": "DIRECT_URL",
+    "id": "com.ktune.jewish",
+    "directUrl": "https://github.com/super-atar/k-tune/releases/latest/download/k-tune-novideo.apk"
+  },
+  "notes": "A YouTube Music client from super-atar/k-tune. Every release carries two APKs with the same package name, versionCode and certificate: k-tune.apk and k-tune-novideo.apk. Only the novideo build is offered, so the source is the stable latest-release link to that one file rather than a GITHUB entry: GithubReleases.pickApk cannot choose between two APKs that name no ABI and would take whichever the API lists first. The cost is that the store does not offer updates for it, since only GITHUB entries are checked for newer releases. Pin and version from k-tune-novideo.apk of v0.9.27 (versionCode 157), signer CN=Unknown, OU=Unknown, O=Unknown. Flagged hasUnmodestImage because album art and artist photos come from YouTube Music and cannot be known in advance. No policy, so it is fully open inside the internal filtering."
+}
