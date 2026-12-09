@@ -115,6 +115,9 @@ function validate(body) {
     storeVersion: clean(body.storeVersion, 60),
     catalogRevision: clean(body.catalogRevision, 60),
     userMode: clean(body.userMode, 40),
+    // Whether the filter lets the application on the network, and why not.
+    // Absent from builds before it was added.
+    networkStatus: clean(body.networkStatus, 300),
     device: clean(body.device, 100),
     sdk: clean(body.sdk, 10),
     log: cleanLog(body.log),
@@ -246,6 +249,7 @@ async function fileIssue(env, report) {
     `| גרסת שני שבילין | ${report.appVersion || "-"} |`,
     `| מהדורת קטלוג | ${report.catalogRevision || "-"} |`,
     `| מצב סינון | ${report.userMode || "-"} |`,
+    ...(report.networkStatus ? [`| מצב רשת | ${report.networkStatus} |`] : []),
     `| מכשיר | ${report.device || "-"} (SDK ${report.sdk || "-"}) |`,
     ...logBlock(report.log),
   ].join("\n");
