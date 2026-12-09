@@ -54,6 +54,15 @@
       "pattern": "^([0-9a-f]{64}|)$",
       "description": "Lower case hex SHA-256 of the signing certificate. May be empty for SYSTEM entries only."
     },
+    "additionalSha256": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      },
+      "uniqueItems": true,
+      "description": "Further certificates allowed to speak for the package, for one that ships under more than one key. Each must differ from sha256."
+    },
     "availableInStore": {
       "type": "boolean",
       "default": true

@@ -7,6 +7,9 @@
   "category": "SYSTEM",
   "minimumVersionCode": 0,
   "sha256": "5f2391277b1dbd489000467e4c2fa6af802430080457dce2f618992e9dfb5402",
+  "additionalSha256": [
+    "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83"
+  ],
   "availableInStore": false,
   "grantsNetworkAccess": true,
   "minUserMode": "NAVIGATION_ONLY",
