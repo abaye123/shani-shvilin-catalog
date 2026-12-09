@@ -14,9 +14,9 @@
     "hasUnmodestImage": true
   },
   "source": {
-    "type": "DIRECT_URL",
-    "id": "com.ktune.jewish",
-    "directUrl": "https://github.com/super-atar/k-tune/releases/latest/download/k-tune-novideo.apk"
+    "type": "GITHUB",
+    "id": "super-atar/k-tune",
+    "directUrl": "https://github.com/super-atar/k-tune/releases/latest"
   },
-  "notes": "A YouTube Music client from super-atar/k-tune. Every release carries two APKs with the same package name, versionCode and certificate: k-tune.apk and k-tune-novideo.apk. Only the novideo build is offered, so the source is the stable latest-release link to that one file rather than a GITHUB entry: GithubReleases.pickApk cannot choose between two APKs that name no ABI and would take whichever the API lists first. The cost is that the store does not offer updates for it, since only GITHUB entries are checked for newer releases. Pin and version from k-tune-novideo.apk of v0.9.27 (versionCode 157), signer CN=Unknown, OU=Unknown, O=Unknown. Flagged hasUnmodestImage because album art and artist photos come from YouTube Music and cannot be known in advance. No policy, so it is fully open inside the internal filtering."
+  "notes": "A YouTube Music client from super-atar/k-tune. From v0.9.28 every release carries two APKs with the same package name, versionCode and certificate: k-tune.apk and k-tune-novideo-universal.apk. Only the novideo build is offered: GithubReleases.pickApk takes the asset whose name says universal when no name carries an ABI, which is that one, so this is an ordinary GITHUB entry and the store offers its updates. Until v0.9.27 the novideo asset was k-tune-novideo.apk and the entry used a fixed latest-download link to it. Verified on v0.9.28: versionName 0.9.28, versionCode 157 (the maintainer does not raise it with each release), signer CN=Unknown, OU=Unknown, O=Unknown. Flagged hasUnmodestImage because album art and artist photos come from YouTube Music and cannot be known in advance. No policy, so it is fully open inside the internal filtering."
 }
