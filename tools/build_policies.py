@@ -21,7 +21,10 @@ from datetime import datetime, timezone
 from build_catalog import CATEGORIES, DIR_TO_CATEGORY, PACKAGE_RE, write_json
 
 TYPES = {"Fixed", "ModeBased", "MultiMode"}
-NETWORK_MODES = {"OFFLINE", "FULL_OPEN", "WHITELIST", "BLACKLIST"}
+# LOCAL_ONLY: private addresses only, every name lookup refused. For an
+# application that talks to a device on its own Wi-Fi, such as a dash cam.
+# Known to every v2 build (NetworkMode.LOCAL_ONLY since the first one).
+NETWORK_MODES = {"OFFLINE", "FULL_OPEN", "WHITELIST", "BLACKLIST", "LOCAL_ONLY"}
 USER_MODES = {
     "OFFLINE", "LOCAL_ONLY", "NAVIGATION_ONLY", "NAVIGATION_AND_MAIL_ONLY",
     "REDUCED_RISK", "MOST_OPEN",

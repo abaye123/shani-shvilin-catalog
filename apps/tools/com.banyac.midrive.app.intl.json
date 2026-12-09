@@ -1,0 +1,18 @@
+{
+  "packageName": "com.banyac.midrive.app.intl",
+  "displayName": {
+    "he": "70mai - מצלמת דרך",
+    "en": "70mai"
+  },
+  "category": "TOOLS",
+  "minimumVersionCode": 281,
+  "sha256": "a6bef103539b38cdb207de56756ddc319a9bbae3a85feec30fe9d0a6fac7dbb2",
+  "availableInStore": true,
+  "grantsNetworkAccess": true,
+  "minUserMode": "LOCAL_ONLY",
+  "source": {
+    "type": "PLAY",
+    "id": "com.banyac.midrive.app.intl"
+  },
+  "notes": "The companion application of 70mai dash cams: it joins the camera's own Wi-Fi and shows and downloads its recordings from there. Requested for that and nothing else, so its policy is LOCAL_ONLY: private addresses only, no name lookups, which keeps out its cloud, community feed and store while leaving the camera reachable. minUserMode LOCAL_ONLY for the same reason, the lowest mode in which a local network is allowed. Taken from Play on the test device: versionName 4.6.0, versionCode 281, signed by Play app signing (CN=Android, O=Google Inc.). No PairIP: nothing of com.pairip in the manifest, so an install from the store runs as is. Not yet tried with a camera: whether it opens without signing in, and whether its traffic reaches the camera while mobile data stays the default network, are both open."
+}

@@ -1,0 +1,10 @@
+{
+  "type": "Fixed",
+  "packageName": "com.banyac.midrive.app.intl",
+  "category": "TOOLS",
+  "networkPolicy": {
+    "mode": "LOCAL_ONLY"
+  },
+  "minimumVersionCode": 281,
+  "notes": "A dash cam serves its recordings on its own Wi-Fi, at a private address; that is all this application is let reach. Its cloud account, firmware downloads, community feed and shop are on the internet and stay closed."
+}
