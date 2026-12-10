@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T22:27:13Z",
-  "sourceTag": "962d2948654bb139",
+  "generatedAt": "2026-12-10T10:03:13Z",
+  "sourceTag": "101b7197db590040",
   "policies": [
     {
       "type": "Fixed",
@@ -1230,6 +1230,45 @@
       },
       "minimumVersionCode": 132,
       "notes": "Written from the binary and from the tunnel. React Native. What it needs: approd.delek.co.il, two AWS API gateways (7c1onfuelg.execute-api.us-east-1.amazonaws.com, bj0wg0duv6.execute-api.eu-central-1.amazonaws.com), CreditGuard for payment, Google Maps and Firebase. Blocked: AppsFlyer under the 7nrf9w prefix and Emarsys marketing."
+    },
+    {
+      "type": "Fixed",
+      "packageName": "net.osmand",
+      "category": "NAVIGATION",
+      "networkPolicy": {
+        "mode": "BLACKLIST",
+        "desc": "Social networks are blocked; maps, map downloads, search and routing stay open",
+        "spec": {
+          "type": "HostList",
+          "hosts": [
+            "www.facebook.com",
+            "facebook.com",
+            "instagram.com",
+            "www.instagram.com",
+            "x.com",
+            "twitter.com",
+            "t.me",
+            "vk.com",
+            "ok.ru",
+            "flickr.com",
+            "www.flickr.com"
+          ]
+        }
+      },
+      "minimumVersionCode": 5503,
+      "notes": "Written from the binary (5.5.3). What it needs: osmand.net and its subdomains (download.osmand.net for the offline maps, maptile.osmand.net and tile.osmand.net for online tiles, data.osmand.net, the account and the purchases), the OpenStreetMap API and Nominatim for editing and search, and the online routing services a user may choose (router.project-osrm.org, graphhopper.com, api.openrouteservice.org). core-jams-rdr.maps.yandex.net is an optional traffic layer, left open.\n\nBlocked: the social links on the about screen (Facebook, Instagram, X, Telegram, VK, OK, Flickr).\n\nuserContentHosts are the photos: Mapillary and Panoramax street-level imagery, and the Wikipedia and Wikivoyage photos shown on points of interest (upload.wikimedia.org, commons.wikimedia.org). Blocked unless the device allows user content; the offline maps, routing and search do not touch them. Mapillary serves the images themselves from Facebook's CDN; blocking graph.mapillary.com, which hands out their addresses, stops them first. Not yet watched on a device through the filter.",
+      "userContentHosts": [
+        "upload.wikimedia.org",
+        "commons.wikimedia.org",
+        "graph.mapillary.com",
+        "tiles.mapillary.com",
+        "a.mapillary.com",
+        "www.mapillary.com",
+        "mapillary.com",
+        "api.panoramax.xyz",
+        "panoramax.openstreetmap.fr",
+        "panoramax.ign.fr"
+      ]
     },
     {
       "type": "Fixed",

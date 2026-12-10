@@ -1,0 +1,19 @@
+{
+  "packageName": "net.osmand",
+  "displayName": {
+    "he": "OsmAnd - מפות וניווט אופליין",
+    "en": "OsmAnd"
+  },
+  "category": "NAVIGATION",
+  "minimumVersionCode": 5503,
+  "sha256": "d192f4fffff2fae37f2821e4ca44f4cbe2483e7ffa24a8472043f685dd5bed27",
+  "availableInStore": true,
+  "grantsNetworkAccess": true,
+  "minUserMode": "REDUCED_RISK",
+  "flags": {},
+  "source": {
+    "type": "PLAY",
+    "id": "net.osmand"
+  },
+  "notes": "Offline maps and navigation on OpenStreetMap, open source. Pin and version from the build installed from Play (5.5.3, versionCode 5503), signed with the developer's own key (CN=Victor Shcherb, O=OsmAnd), not Play App Signing. No PairIP, no ad SDK. Street-level photos (Mapillary, Panoramax) and Wikipedia and Wikivoyage photos are listed in its policy as userContentHosts, so they are blocked unless the device allows user content; with them blocked nothing is left for a flag, so REDUCED_RISK."
+}
