@@ -1,0 +1,18 @@
+{
+  "packageName": "il.evedge.evedge",
+  "displayName": {
+    "he": "EVedge - עמדות טעינה",
+    "en": "EVedge"
+  },
+  "category": "TOOLS",
+  "minimumVersionCode": 1796311906,
+  "sha256": "e648f9110fb3e3161d8b2de0ff3163fd141b3ba91088157e0e9e30161c32c042",
+  "availableInStore": true,
+  "grantsNetworkAccess": true,
+  "minUserMode": "NAVIGATION_ONLY",
+  "source": {
+    "type": "PLAY",
+    "id": "il.evedge.evedge"
+  },
+  "notes": "EV-Edge public charging stations (the home and office application is a separate one, energy.wevo.evedge). React Native, Stripe, Infobip chat, Google Maps, Firebase. No PairIP. No policy, so it is open inside the tunnel. Only the opening screen was seen on a device. Pin and version from the build installed from Play (5.290.2, versionCode 1796311906), signed with the developer's own key (CN=EVedge LTD, C=IL)."
+}

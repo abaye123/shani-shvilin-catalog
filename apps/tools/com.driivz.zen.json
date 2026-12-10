@@ -1,0 +1,18 @@
+{
+  "packageName": "com.driivz.zen",
+  "displayName": {
+    "he": "ZEN ENERGY - טעינת רכב חשמלי",
+    "en": "ZEN Energy"
+  },
+  "category": "TOOLS",
+  "minimumVersionCode": 27755,
+  "sha256": "528421e8629cacd53e7151eed42074df8e172d70478d10c5a2ad1de25818d59e",
+  "availableInStore": true,
+  "grantsNetworkAccess": true,
+  "minUserMode": "NAVIGATION_ONLY",
+  "source": {
+    "type": "PLAY",
+    "id": "com.driivz.zen"
+  },
+  "notes": "ZEN Energy EV charging, on the Driivz platform like EVI and ON. Payment SDKs (Stripe, PayPal, Braintree), Firebase. No PairIP. No policy, so it is open inside the tunnel. Only the opening screen was seen on a device. Pin and version from the build installed from Play (9.5.12-d63e8dd896, versionCode 27755), signed with Play App Signing (CN=Android, O=Google Inc.)."
+}

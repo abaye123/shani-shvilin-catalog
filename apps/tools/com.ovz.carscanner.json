@@ -1,0 +1,18 @@
+{
+  "packageName": "com.ovz.carscanner",
+  "displayName": {
+    "he": "Car Scanner - אבחון רכב OBD2",
+    "en": "Car Scanner ELM OBD2"
+  },
+  "category": "TOOLS",
+  "minimumVersionCode": 42002053,
+  "sha256": "a92ffe7b011b04a20649fc03a9d88de696f9c61cb10d7789b0e43a59cf72681b",
+  "availableInStore": true,
+  "grantsNetworkAccess": true,
+  "minUserMode": "REDUCED_RISK",
+  "source": {
+    "type": "PLAY",
+    "id": "com.ovz.carscanner"
+  },
+  "notes": "Reads and clears fault codes through an ELM327 OBD2 adapter, over Bluetooth or Wi-Fi. It carries AdMob; the ad hosts found in the binary (googleads.g.doubleclick.net, pagead2.googlesyndication.com, imasdk.googleapis.com) are all on the global blocklist, so it has no policy of its own. No PairIP. Not tried with an adapter. Pin and version from the build installed from Play (2.2.53, versionCode 42002053), signed with the developer's own key (CN=0vZ)."
+}

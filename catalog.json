@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T10:03:13Z",
+  "generatedAt": "2026-12-10T11:01:37Z",
   "entries": [
     {
       "packageName": "air.com.cellogroup.Cellopark",
@@ -351,6 +351,24 @@
       ]
     },
     {
+      "packageName": "com.citycar.flutter",
+      "displayName": {
+        "he": "סיטי קאר - רכב שיתופי",
+        "en": "City Car"
+      },
+      "category": "TOOLS",
+      "minimumVersionCode": 291,
+      "sha256": "3f1e0a0b61ed1becafac27c457cd1fcc4ed6d58ab123790a8fdea199d8f2cde5",
+      "availableInStore": true,
+      "grantsNetworkAccess": true,
+      "minUserMode": "NAVIGATION_ONLY",
+      "source": {
+        "type": "PLAY",
+        "id": "com.citycar.flutter"
+      },
+      "notes": "City Car car sharing. Flutter, Google Maps, Firebase, payment through Tranzila. No PairIP. No policy, so it is open inside the tunnel; the ad hosts its Google libraries name are on the global blocklist. Only the opening screen was seen on a device. Pin and version from the build installed from Play (0.1.291, versionCode 291), signed with Play App Signing (CN=Android, O=Google Inc.)."
+    },
+    {
       "packageName": "com.doscast.app",
       "displayName": {
         "he": "דוסקאסט",
@@ -431,6 +449,24 @@
         "https://play-lh.googleusercontent.com/unGydVYxhwrMIo4ygpE6XLK43drvKVEfsQp8zHIDBLzHjR2Yu5ytLkPbKNrcS2AFLt9h9DYWxzDveJX2yAjh_A",
         "https://play-lh.googleusercontent.com/xjlz7pnojVRppPuWah6OI0gnSY0NR-BJNbsIy0voWqBfnwAPRA2SOoqUyZJkDSIj48YJbY-6KB3v6kBer6c8"
       ]
+    },
+    {
+      "packageName": "com.driivz.zen",
+      "displayName": {
+        "he": "ZEN ENERGY - טעינת רכב חשמלי",
+        "en": "ZEN Energy"
+      },
+      "category": "TOOLS",
+      "minimumVersionCode": 27755,
+      "sha256": "528421e8629cacd53e7151eed42074df8e172d70478d10c5a2ad1de25818d59e",
+      "availableInStore": true,
+      "grantsNetworkAccess": true,
+      "minUserMode": "NAVIGATION_ONLY",
+      "source": {
+        "type": "PLAY",
+        "id": "com.driivz.zen"
+      },
+      "notes": "ZEN Energy EV charging, on the Driivz platform like EVI and ON. Payment SDKs (Stripe, PayPal, Braintree), Firebase. No PairIP. No policy, so it is open inside the tunnel. Only the opening screen was seen on a device. Pin and version from the build installed from Play (9.5.12-d63e8dd896, versionCode 27755), signed with Play App Signing (CN=Android, O=Google Inc.)."
     },
     {
       "packageName": "com.egged.egg",
@@ -1025,6 +1061,24 @@
       ]
     },
     {
+      "packageName": "com.ovz.carscanner",
+      "displayName": {
+        "he": "Car Scanner - אבחון רכב OBD2",
+        "en": "Car Scanner ELM OBD2"
+      },
+      "category": "TOOLS",
+      "minimumVersionCode": 42002053,
+      "sha256": "a92ffe7b011b04a20649fc03a9d88de696f9c61cb10d7789b0e43a59cf72681b",
+      "availableInStore": true,
+      "grantsNetworkAccess": true,
+      "minUserMode": "REDUCED_RISK",
+      "source": {
+        "type": "PLAY",
+        "id": "com.ovz.carscanner"
+      },
+      "notes": "Reads and clears fault codes through an ELM327 OBD2 adapter, over Bluetooth or Wi-Fi. It carries AdMob; the ad hosts found in the binary (googleads.g.doubleclick.net, pagead2.googlesyndication.com, imasdk.googleapis.com) are all on the global blocklist, so it has no policy of its own. No PairIP. Not tried with an adapter. Pin and version from the build installed from Play (2.2.53, versionCode 42002053), signed with the developer's own key (CN=0vZ)."
+    },
+    {
       "packageName": "com.pcentra.ravkavonlinemobile",
       "displayName": {
         "he": "רב-קו אונליין",
@@ -1584,6 +1638,24 @@
       "riskNote": {
         "he": "במסך הבית ובלשונית \"מה חדש\" מוצגים באנרים, תמונות פרסום וסטוריז של פז. הם מתחלפים בלי עדכון של האפליקציה, ועלולים לכלול תמונות של אנשים. סרטוני \"מה חדש\" חסומים."
       }
+    },
+    {
+      "packageName": "il.evedge.evedge",
+      "displayName": {
+        "he": "EVedge - עמדות טעינה",
+        "en": "EVedge"
+      },
+      "category": "TOOLS",
+      "minimumVersionCode": 1796311906,
+      "sha256": "e648f9110fb3e3161d8b2de0ff3163fd141b3ba91088157e0e9e30161c32c042",
+      "availableInStore": true,
+      "grantsNetworkAccess": true,
+      "minUserMode": "NAVIGATION_ONLY",
+      "source": {
+        "type": "PLAY",
+        "id": "il.evedge.evedge"
+      },
+      "notes": "EV-Edge public charging stations (the home and office application is a separate one, energy.wevo.evedge). React Native, Stripe, Infobip chat, Google Maps, Firebase. No PairIP. No policy, so it is open inside the tunnel. Only the opening screen was seen on a device. Pin and version from the build installed from Play (5.290.2, versionCode 1796311906), signed with the developer's own key (CN=EVedge LTD, C=IL)."
     },
     {
       "packageName": "il.org.osm.israelhiking",

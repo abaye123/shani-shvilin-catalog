@@ -1,0 +1,18 @@
+{
+  "packageName": "com.citycar.flutter",
+  "displayName": {
+    "he": "סיטי קאר - רכב שיתופי",
+    "en": "City Car"
+  },
+  "category": "TOOLS",
+  "minimumVersionCode": 291,
+  "sha256": "3f1e0a0b61ed1becafac27c457cd1fcc4ed6d58ab123790a8fdea199d8f2cde5",
+  "availableInStore": true,
+  "grantsNetworkAccess": true,
+  "minUserMode": "NAVIGATION_ONLY",
+  "source": {
+    "type": "PLAY",
+    "id": "com.citycar.flutter"
+  },
+  "notes": "City Car car sharing. Flutter, Google Maps, Firebase, payment through Tranzila. No PairIP. No policy, so it is open inside the tunnel; the ad hosts its Google libraries name are on the global blocklist. Only the opening screen was seen on a device. Pin and version from the build installed from Play (0.1.291, versionCode 291), signed with Play App Signing (CN=Android, O=Google Inc.)."
+}
